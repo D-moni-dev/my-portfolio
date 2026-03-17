@@ -1,0 +1,255 @@
+body{
+    background: #f4f4f4;
+    overflow-x: hidden;
+
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+    background: #ffffff;
+}
+
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.menu{
+display:none;
+font-size:28px;
+cursor:pointer;
+}
+
+#menu{
+display:none;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: #333;
+}
+
+.btn{
+    background: #4f46e5;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px;
+}
+
+.hero-text h1{
+    font-size: 40px;
+}
+
+.hero-text h2{
+    margin: 10px 0;
+    color: #4f46e5;
+}
+
+.hero-text p{
+    margin-bottom: 20px;
+    max-width: 400px;
+}
+
+.hero-img{
+    flex: 1;
+    height: 500px;
+    overflow: hidden;
+    border-radius: 25px;
+}
+
+.hero-img img{
+    border-radius: 10px;
+    width: 100%;
+    margin: 20px 10px;
+    height: 80%;
+    object-fit: cover;
+    display: block;
+
+}
+
+.skills{
+    align-items: center;
+    
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.skill-container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    
+}
+
+.skill{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:10px;
+width:200px;
+box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+
+.card i{
+font-size:40px;
+color:#4f46e5;
+margin-bottom:10px;
+}
+
+
+.projects{
+    text-align: center;
+    padding: 60px;
+}
+
+.project-container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.project-card{
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+    box-shadow:0 5px 10px rgba(0,0,0,0.1);box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+.project-card img{
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.project-card a{
+    text-decoration: none;
+}
+
+
+
+.contact{
+    text-align: center;
+    padding: 60px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    margin: auto;
+    gap: 10px;
+}
+
+input,textarea{
+padding:10px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+
+@media (max-width:768px){
+
+.menu{
+display:block;
+}
+
+.nav-links{
+position:absolute;
+top:70px;
+left:0;
+width:100%;
+background:white;
+flex-direction:column;
+align-items:center;
+max-height:0;
+overflow:hidden;
+transition:0.3s;
+}
+
+.section{
+width:90%;
+max-width:1200px;
+margin:auto;
+padding:60px 0;
+}
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.hero img{
+width:100%;
+max-width:100%;
+}
+.projects{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+flex-direction: column;
+}
+
+.project-card{
+flex:1 1 280px;
+}
+
+.project-container{
+flex-direction:column;
+align-items:center;
+}
+
+.contact{
+display:flex;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.contact form{
+flex:1 1 300px;
+}
+
+img{
+max-width:100%;
+height:auto;
+display:block;
+}
+
+.skill-container{
+flex-direction:column;
+align-items:center;
+}
+
+#menu:checked ~ .nav-links{
+max-height:300px;
+padding:20px 0;
+}
+
+}
+
+
